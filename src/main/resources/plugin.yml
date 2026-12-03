@@ -1,0 +1,11 @@
+name: AutomaticSorter
+version: 1.0.0
+main: dev.sorter.SorterPlugin
+api-version: '1.21.11'
+description: Paper port of the Automatic Sorter mod by Luke Smith (GPL-2.0)
+commands:
+  as_basespeed: { usage: "/as_basespeed <value>", permission: automaticsorter.admin }
+  as_basespeedboostperupgrade: { usage: "/as_basespeedboostperupgrade <value>", permission: automaticsorter.admin }
+  as_instantsort: { usage: "/as_instantsort <true|false>", permission: automaticsorter.admin }
+permissions:
+  automaticsorter.admin: { default: op }

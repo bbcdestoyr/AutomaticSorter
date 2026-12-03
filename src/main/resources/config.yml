@@ -1,0 +1,7 @@
+base-speed: 4.0
+speed-boost-per-upgrade: 0.4
+instant-sort: false
+# Direct download link to AutomaticSorter-resourcepack.zip, and its SHA-1.
+resource-pack-url: ""
+resource-pack-sha1: ""
+resource-pack-required: true
